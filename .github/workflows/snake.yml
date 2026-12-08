@@ -24,6 +24,20 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
+      - name: crop to the contribution grid
+        run: |
+          python3 - <<'PY'
+          import glob, re
+          for f in glob.glob("dist/*.svg"):
+              svg = open(f).read()
+              rects = re.findall(r'<rect class="c" x="(\d+)" y="(\d+)"', svg)
+              w = max(int(x) for x, _ in rects) + 14
+              h = max(int(y) for _, y in rects) + 14
+              svg = re.sub(r'<svg viewBox="[^"]*" width="\d+" height="\d+"',
+                           f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}"', svg, count=1)
+              open(f, "w").write(svg)
+          PY
+
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:

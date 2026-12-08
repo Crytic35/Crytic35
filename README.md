@@ -122,14 +122,6 @@ Hello! I'm **Crytic35**, a developer who enjoys digging into large   open-source
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Crytic35&theme=dracula" height="150"/>
-  <img src="https://github-profile-trophy.vercel.app/?username=Crytic35&theme=dracula" height="150"/>
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="center">
