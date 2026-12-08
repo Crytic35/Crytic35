@@ -91,15 +91,9 @@ Hello! I'm **Crytic35**, a developer who enjoys digging into large   open-source
 
 ## 🚀 Featured Projects
 
-- **KAIZEN – Agentic Workflow Platform:** Breaks complex goals into smaller deliverables, builds a dependency-aware plan, and coordinates specialized agents through it with human-in-the-loop checkpoints. Built with LangGraph, LangChain, Gemini, Vertex AI and RAG over ChromaDB.
+- **[KAIZEN](https://github.com/pojeesahil/Kaizen) – Agentic Workflow Platform:** Breaks complex goals into smaller deliverables, builds a dependency-aware plan, and coordinates specialized agents through it with human-in-the-loop checkpoints. Built with LangGraph, LangChain, Gemini, Vertex AI and RAG over ChromaDB.
 
 - **[SentinelX](https://github.com/Crytic35/SentinelX) – Zero-Trust Security for AI Payment Agents:** Pre-execution authorization gateway that stops autonomous shopping and payment bots from spending money they shouldn't. (PayPal AI Hackathon 2026)
-
-- **[MathSpace](https://github.com/Crytic35/MathSpace) – Interactive Geometry Workspace:** Define vectors, lines and planes, get step-by-step derivations in KaTeX, and see them in real-time 2D/3D. (Devpost Build With AI)
-
-- **[What's Inside?](https://github.com/Crytic35/WhatsInside) – Product Label Intelligence:** Local-first, privacy-preserving scanner that explains what each ingredient on a product label does and what the evidence says. (Hacktoberfest / Dev Weekend)
-
-- **[CPUSimulator](https://github.com/Crytic35/CPUSimulator) – CPU Simulator in C++:** A simple processor simulator written in C++.
 
 ---
 
