@@ -11,7 +11,7 @@
 
 ## About Me
 
-<img align="right" alt="About Me GIF" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350" height="300" />
+<img align="right" alt="Animated illustration of me coding on a laptop" src="./assets/coding.gif" width="380" />
 
 Hello! I'm **Crytic35**, a developer who enjoys digging into large open-source codebases and shipping hackathon projects on the side. Lately I've been contributing to game-engine preservation and scientific computing projects.
 
