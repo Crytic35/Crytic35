@@ -86,6 +86,8 @@ Hello! I'm **Crytic35**, a developer who enjoys digging into large open-source c
 
 ## 🚀 Featured Projects
 
+- **KAIZEN – Agentic Workflow Platform:** Breaks complex goals into smaller deliverables, builds a dependency-aware plan, and coordinates specialized agents through it with human-in-the-loop checkpoints. Built with LangGraph, LangChain, Gemini, Vertex AI and RAG over ChromaDB.
+
 - **[SentinelX](https://github.com/Crytic35/SentinelX) – Zero-Trust Security for AI Payment Agents:** Pre-execution authorization gateway that stops autonomous shopping and payment bots from spending money they shouldn't. (PayPal AI Hackathon 2026)
 
 - **[MathSpace](https://github.com/Crytic35/MathSpace) – Interactive Geometry Workspace:** Define vectors, lines and planes, get step-by-step derivations in KaTeX, and see them in real-time 2D/3D. (Devpost Build With AI)
@@ -93,6 +95,13 @@ Hello! I'm **Crytic35**, a developer who enjoys digging into large open-source c
 - **[What's Inside?](https://github.com/Crytic35/WhatsInside) – Product Label Intelligence:** Local-first, privacy-preserving scanner that explains what each ingredient on a product label does and what the evidence says. (Hacktoberfest / Dev Weekend)
 
 - **[CPUSimulator](https://github.com/Crytic35/CPUSimulator) – CPU Simulator in C++:** A simple processor simulator written in C++.
+
+---
+
+## 🧩 LeetCode Stats
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/Pranit_35?theme=dark&font=baloo&ext=contest" />
+</p>
 
 ---
 
@@ -115,6 +124,12 @@ Hello! I'm **Crytic35**, a developer who enjoys digging into large open-source c
 ## 🌐 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/pranitmathane/">
+    <img src="https://img.shields.io/badge/LinkedIn-Pranit%20Mathane-0077B5?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://leetcode.com/u/Pranit_35/">
+    <img src="https://img.shields.io/badge/LeetCode-Pranit__35-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
   <a href="https://github.com/Crytic35">
     <img src="https://img.shields.io/badge/GitHub-Crytic35-121013?style=for-the-badge&logo=github"/>
   </a>
