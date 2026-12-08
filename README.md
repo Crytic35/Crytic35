@@ -17,9 +17,9 @@ Hello! I'm **Crytic35**, a developer who enjoys digging into large open-source c
 
 - 🔭 Currently contributing to **ScummVM**, **Ferrite.jl** and **Trixi.jl**
 - 👯 Looking to collaborate on open-source C++, Julia or AI projects
-- 🤝 Looking for help with GPU kernels and numerical methods
-- 🌱 Currently learning finite element methods and high-order numerical simulations
-- 💬 Ask me about C++, Julia, Python, or retro game engines
+- 🤝 Exploring agentic AI and building agent harnesses
+- 🌱 Currently learning GPU kernels, finite element methods and numerical simulations
+- 💬 Ask me about C++, Python, Julia or Rust
 
 ---
 
