@@ -105,10 +105,14 @@ Hello! I'm **Crytic35**, a developer who enjoys digging into large open-source c
 
 ---
 
-## 3D Contribution Calendar
+## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Calendar" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Crytic35/Crytic35/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Crytic35/Crytic35/output/github-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Crytic35/Crytic35/output/github-snake.svg" />
+  </picture>
 </div>
 
 ---
